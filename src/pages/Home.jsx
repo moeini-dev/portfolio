@@ -1,6 +1,6 @@
 import './home.css';
 import astronaut from './../assets/png/image-from-rawpixel-id-12158813-png.webp';
-import statue from './../assets/png/alex-shuper-zoiROwz_2IU-unsplash.png';
+import statue from './../assets/png/alex-shuper-zoiROwz_2IU-unsplash.webp';
 import twisted_shape from './../assets/png/twisted_shape.png';
 import hologram_hand from './../assets/png/simon-lee-ynmPY1MLwMs-unsplash-removebg-preview.webp'
 import polished_obj from './../assets/png/rohit-choudhari-S6KP_UX2O9s-unsplash-removebg-preview.webp' 
@@ -86,7 +86,8 @@ function Home () {
             <ul className="skill-text">
               <li>Users & System Requirements Analysis</li>
               <li>Database Architecture Design</li>
-              <li>Scrum</li>
+              <li>Utilizing AI to enhance efficiency</li>
+              <li>Scrum - Agile methodology</li>
             </ul>
           </div>
         </div>
@@ -99,6 +100,7 @@ function Home () {
                 <li>Python</li>
                 <li>Node.js</li>
                 <li>Express.js</li>
+                <li>Prisma ORM</li>
                 <li>Sequelize ORM</li>
                 <li>MySQL</li>
               </ul>
@@ -108,6 +110,7 @@ function Home () {
                 <li>JWT</li>
                 <li>Docker</li>
                 <li>Git/GitHub</li>
+                <li>MongoDB</li>
               </ul>
             </div>
           </div>
@@ -117,10 +120,10 @@ function Home () {
           <div className="skill-context">
             <div className="skill-title">Front-End<br/>Develpment</div>
             <ul className="skill-text">
-              <li>HTML - CSS</li>
-              <li></li>
-              <li>JavaScript</li>
+              <li>Next.js</li>
               <li>React.js</li>
+              <li>JavaScript</li>
+              <li>HTML - CSS</li>
             </ul>
           </div>
         </div>
@@ -136,6 +139,21 @@ function Home () {
             </ul>
           </div>
         </div>
+      </section>
+      <section class="about-me-wrapper projects">
+          <h2>Projects</h2>
+          <div className="projects-list">
+            {projects.map((project) => (
+              <Project
+                title={project.title}
+                description={project.description}
+                image={project.image}
+                link={project.link}
+                stack={project.stack}
+                key={project.title}
+              />
+            ))}
+          </div>
       </section>
       <section class="about-me-wrapper">
           <h2>About Me</h2>
