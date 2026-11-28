@@ -98,10 +98,10 @@ function Home () {
       <section class="about-me-wrapper">
           <h2>About Me</h2>
           <div className="about-me-text">
-            I'm a young developer with a Bachelor's Degree of Computer Engineering.<br/>
-            I consider myself more as a Back-end Developer than a Fullstack.<br/>
-            Humanity, honesty, justice, and privacy are the most important things I value.<br/>
-            OH, and as a matter of fact, I prefer Tab over Spaces...<br/>
+            <p>I'm Ali; A FullStack Next.js developer with a Bachelor's Degree in Computer Engineering.</p>
+            <p>My main focus is on creating responsive websites Using <strong>React.js</strong> by utillizing <strong>Next.js</strong>, <strong>Node.js</strong>, and <strong>Tailwind CSS</strong>, following modern web design principles.</p>
+            <p>As an aspiring developer, I am highly motivated to collaborate with and learn from experienced teams where I can contribute my energy to real-world projects alongside the masters.</p>
+            <p>As a human, humanity, honesty, justice, and privacy are the most important values I appreciate.</p>
           </div>
       </section>
       <section class="about-me-wrapper contact">
