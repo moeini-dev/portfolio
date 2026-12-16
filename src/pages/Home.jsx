@@ -8,6 +8,8 @@ import Project from '../components/Project';
 import ebookStore from './../assets/png/ebookStore.jpg';
 import airbnb from './../assets/png/airbnb.jpg';
 import apiPicture from './../assets/png/api.jpg';
+import Dialog from '../components/Dialog/Dialog';
+import { useEffect, useState } from 'react';
 
 const StackSVGIcon = {
   'next': <svg xmlns="http://www.w3.org/2000/svg" fill="var(--emphesis-color)" width="1.2rem" height="1.2rem" viewBox="0 0 128 128"><path d="M64 0C28.7 0 0 28.7 0 64s28.7 64 64 64c11.2 0 21.7-2.9 30.8-7.9L48.4 55.3v36.6h-6.8V41.8h6.8l50.5 75.8C116.4 106.2 128 86.5 128 64c0-35.3-28.7-64-64-64zm22.1 84.6l-7.5-11.3V41.8h7.5v42.8z"/></svg>,
@@ -49,6 +51,8 @@ const projects = [
 
 function Home () {
 
+  const [scrolled, setScrolled] = useState(0);
+
   function scrollToSkills() {
     const windowHeight = window.innerHeight;
     window.scrollBy(0, ((windowHeight) + windowHeight * 0.1 - window.scrollY) );   // 0.1 = 10vh margin of the container
@@ -57,6 +61,7 @@ function Home () {
   return (
     <>
 			<div className="hero-container">
+        <Dialog />
         <div className="hero-background"></div>
         <div className="hero-context">
           <div className="hero-left">
@@ -122,6 +127,7 @@ function Home () {
             <ul className="skill-text">
               <li>Next.js</li>
               <li>React.js</li>
+              <li>Tailwind CSS</li>
               <li>JavaScript</li>
               <li>HTML - CSS</li>
             </ul>
